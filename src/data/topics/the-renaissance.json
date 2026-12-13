@@ -1,0 +1,145 @@
+{
+  "id": "the-renaissance",
+  "title": "The Renaissance",
+  "category": "History & Social Studies",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mona_Lisa.jpg",
+  "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/22/Florence%2C_Italy%2C_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg",
+  "teaser": "Meet the artists, thinkers, builders, and inventors whose fresh ideas helped change Europe hundreds of years ago.",
+  "summary": {
+    "intro": "The Renaissance was a time of new interest in art, learning, science, and the ideas of ancient Greece and Rome. The word Renaissance means “rebirth.” It began in Italian cities such as Florence around the 1300s, then spread across Europe over the next several centuries. Artists studied the world closely, scholars asked new questions, and inventions such as the printing press helped ideas travel farther. The Renaissance did not change life for everyone in the same way, but it left behind paintings, buildings, books, and discoveries that people still explore today.",
+    "sections": [
+      { "title": "A New Curiosity", "body": "Renaissance thinkers became curious about people and the world around them. Many studied old Greek and Roman writing, art, and buildings, then used those ideas in new ways. Humanism was a movement that valued learning about human life, history, language, and abilities. It did not mean everyone stopped being religious; many Renaissance people connected their faith with new learning." },
+      { "title": "Artists Make It Real", "body": "Painters and sculptors studied light, bodies, nature, and space to make their art look more lifelike. They used perspective, a way of drawing that makes distant things look smaller, to create a feeling of depth. Leonardo da Vinci painted the Mona Lisa and explored many subjects. Michelangelo sculpted the marble David and painted the ceiling of the Sistine Chapel. Artists learned from one another and often worked for wealthy families or religious leaders who paid for art." },
+      { "title": "Builders and Inventors", "body": "Renaissance builders looked to the balanced shapes of ancient Roman architecture. In Florence, Filippo Brunelleschi designed a remarkable dome for the city’s cathedral, completed in the fifteenth century. Across Europe, new tools and techniques helped people build, make maps, and share knowledge. The printing press with movable metal letters, developed in Europe by Johannes Gutenberg in the mid-1400s, made it faster to produce many copies of a book." },
+      { "title": "Books Carry Ideas", "body": "Before printing spread, books were copied by hand, a slow and costly job. Printing allowed more copies to be made, so books and ideas could reach more readers. Scholars translated and studied ancient texts, wrote in languages people spoke every day, and shared observations about nature and the sky. Not everyone could read or afford books, but printed pages helped learning travel beyond a small circle of scholars." },
+      { "title": "A Changing World", "body": "As Renaissance ideas spread, European sailors made longer voyages, and mapmakers gathered new information. These voyages connected distant places, but they also began periods of conquest and colonization that harmed Indigenous communities. The Renaissance was not one single event or a sudden change for everyone: it unfolded over many generations, in different ways across Europe and beyond. Its artists and ideas still give us clues about how people in the past saw their world." }
+    ],
+    "keyFacts": [
+      "Renaissance means “rebirth,” and the movement began in Italian cities before spreading across Europe.",
+      "Humanism encouraged the study of human life, languages, history, and ancient writing.",
+      "Renaissance artists used perspective to make flat pictures seem to have depth.",
+      "Leonardo da Vinci painted the Mona Lisa; Michelangelo sculpted David and painted the Sistine Chapel ceiling.",
+      "Filippo Brunelleschi designed the dome of Florence Cathedral.",
+      "Johannes Gutenberg’s movable-type printing press helped books and ideas spread more quickly.",
+      "The Renaissance lasted for centuries and changed different places at different times.",
+      "European exploration brought new connections and also led to conquest and colonization that harmed Indigenous peoples."
+    ]
+  },
+  "videos": [
+    {
+      "youtubeId": "GOjBbkGiwq0",
+      "title": "Exploring the Renaissance",
+      "description": "The National Gallery of Ireland’s friendly guide Cozimo explores Renaissance art, artists, and life through the Gallery’s collection. The museum presents it as a five-minute introduction for young learners.",
+      "durationSeconds": 300,
+      "verified": true
+    },
+    {
+      "youtubeId": "Rm0qszPJnc8",
+      "title": "Leonardo da Vinci for Children: Biography for Kids - FreeSchool",
+      "description": "FreeSchool’s child-friendly biography covers Leonardo’s life, major artworks, inventions, and curiosity across several fields. A school resource lists its runtime as 5:01.",
+      "durationSeconds": 301,
+      "verified": true
+    },
+    {
+      "youtubeId": "S7d9cU4vlME",
+      "title": "Why Did the Renaissance Start in Italy? (Short Animated Documentary)",
+      "description": "History Matters explains the Italian conditions that helped Renaissance art, architecture, and classical learning flourish. It adds focused historical context and is a three-minute animated documentary; its pace may suit older children best.",
+      "durationSeconds": 180,
+      "verified": true
+    }
+  ],
+  "readings": [
+    {
+      "title": "Renaissance",
+      "author": "Julie Murray",
+      "year": 2024,
+      "sourceType": "book",
+      "citationChicago": "Murray, Julie. Renaissance. Dash!, 2024.",
+      "summary": "A short, illustrated introduction to the Renaissance, written for young readers. Its simple text offers an approachable first look at the period and its art.",
+      "externalUrl": "https://abdobooks.com/shop/titles/1188"
+    },
+    {
+      "title": "The Renaissance Artists: With History Projects for Kids",
+      "author": "Diane C. Taylor",
+      "year": 2018,
+      "sourceType": "book",
+      "citationChicago": "Taylor, Diane C. The Renaissance Artists: With History Projects for Kids. Nomad Press, 2018.",
+      "summary": "Meet Botticelli, Leonardo, Michelangelo, Raphael, and Titian through their lives and art. The book also includes projects that invite readers to try historical ideas themselves.",
+      "externalUrl": "https://www.follettcontent.com/school/learning-materials/lists/item.cfm?iid=121073941774&list=294517838"
+    },
+    {
+      "title": "Renaissance Art",
+      "author": "National Gallery of Art",
+      "year": 2026,
+      "sourceType": "website",
+      "citationChicago": "National Gallery of Art. “Renaissance Art.” Accessed December 13, 2026.",
+      "summary": "Explore how Renaissance artists used perspective, studied the human figure, and responded to new ideas. The National Gallery’s activities use real artworks as clues to life in the period.",
+      "externalUrl": "https://www.nga.gov/educational-resources/renaissance-art"
+    }
+  ],
+  "aspects": [
+    {
+      "name": "New Ideas and Humanism",
+      "learnMoreImages": [
+        { "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg", "caption": "Raphael’s School of Athens, painted around 1509–1511 in the Vatican. The gathering of ancient thinkers reflects Renaissance interest in studying the ideas of Greece and Rome." }
+      ],
+      "questions": [
+        { "type": "multiple_choice", "prompt": "What does the word Renaissance mean?", "choices": ["Rebirth", "Deep sleep", "Long voyage", "New kingdom"], "correctAnswer": "Rebirth", "explanation": "Renaissance means “rebirth.” The name refers to renewed interest in art, learning, and ideas from ancient Greece and Rome." },
+        { "type": "multiple_choice", "prompt": "Where did the Renaissance begin?", "choices": ["Italian cities", "The North Pole", "Japan", "The Caribbean islands"], "correctAnswer": "Italian cities", "explanation": "The Renaissance first grew in Italian cities, including Florence, before its ideas spread to other places." },
+        { "type": "multiple_choice", "prompt": "What did humanism encourage people to study?", "choices": ["Human life, language, and history", "Only how to sail ships", "Only how to grow crops", "How to build castles for kings"], "correctAnswer": "Human life, language, and history", "explanation": "Humanist scholars studied human life, history, language, and ancient writing. Many also kept their religious beliefs." },
+        { "type": "true_false", "prompt": "Renaissance people became curious about ideas from ancient Greece and Rome.", "correctAnswer": "true", "explanation": "This is true. Scholars and artists studied ancient texts, art, and buildings and found new ways to use their ideas." },
+        { "type": "short_answer", "prompt": "What is the name for the movement that valued learning about human life and abilities?", "correctAnswer": "Humanism", "keywords": ["humanism", "humanist", "humanists"], "explanation": "It is called humanism. Humanists explored people, languages, history, and ideas from the ancient world." }
+      ]
+    },
+    {
+      "name": "Artists and Lifelike Art",
+      "learnMoreImages": [
+        { "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mona_Lisa.jpg", "caption": "Leonardo da Vinci’s Mona Lisa, painted around 1503–1506 and now in the Louvre. Its careful shading and distant landscape show the lifelike details Renaissance painters studied." }
+      ],
+      "questions": [
+        { "type": "multiple_choice", "prompt": "Which artist painted the Mona Lisa?", "choices": ["Leonardo da Vinci", "Johannes Gutenberg", "Filippo Brunelleschi", "Christopher Columbus"], "correctAnswer": "Leonardo da Vinci", "explanation": "Leonardo da Vinci painted the Mona Lisa, one of the best-known portraits from the Renaissance." },
+        { "type": "multiple_choice", "prompt": "What does perspective help an artist show?", "choices": ["Depth and distance", "The sound of music", "The weight of a sculpture", "A map’s directions"], "correctAnswer": "Depth and distance", "explanation": "Perspective makes objects farther away look smaller, helping a flat painting seem to have depth." },
+        { "type": "multiple_choice", "prompt": "What famous ceiling did Michelangelo paint?", "choices": ["The Sistine Chapel ceiling", "The Florence Cathedral dome", "The roof of the Louvre", "The ceiling of the Colosseum"], "correctAnswer": "The Sistine Chapel ceiling", "explanation": "Michelangelo painted scenes across the ceiling of the Sistine Chapel in the Vatican." },
+        { "type": "true_false", "prompt": "Renaissance artists tried to make some paintings look more lifelike.", "correctAnswer": "true", "explanation": "This is true. Artists studied light, nature, and the human body to show realistic details and depth." },
+        { "type": "short_answer", "prompt": "Name the artist who painted the Mona Lisa.", "correctAnswer": "Leonardo da Vinci", "keywords": ["Leonardo", "da Vinci", "Leonardo da Vinci"], "explanation": "Leonardo da Vinci painted the Mona Lisa. He was also curious about science, machines, and the natural world." }
+      ]
+    },
+    {
+      "name": "Buildings and Inventions",
+      "learnMoreImages": [
+        { "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Florence%2C_Italy%2C_Brunelleschi%27s_Dome_of_Florence_Cathedral.jpg", "caption": "The dome of Florence Cathedral, designed by Filippo Brunelleschi and completed in the 1400s. Its huge span shows the bold engineering Renaissance builders brought to the city." }
+      ],
+      "questions": [
+        { "type": "multiple_choice", "prompt": "Who designed the famous dome of Florence Cathedral?", "choices": ["Filippo Brunelleschi", "Raphael", "Johannes Gutenberg", "Marco Polo"], "correctAnswer": "Filippo Brunelleschi", "explanation": "Filippo Brunelleschi designed the dome for Florence Cathedral, a remarkable building project of the Renaissance." },
+        { "type": "multiple_choice", "prompt": "Which earlier architecture inspired many Renaissance builders?", "choices": ["Ancient Roman buildings", "Mayan pyramids", "Viking longhouses", "Modern skyscrapers"], "correctAnswer": "Ancient Roman buildings", "explanation": "Renaissance builders looked to ancient Roman structures and reused ideas about balanced shapes and columns." },
+        { "type": "multiple_choice", "prompt": "What did movable type help printers do?", "choices": ["Reuse letters to print many pages", "Paint pictures with sunlight", "Build domes without tools", "Send messages by telephone"], "correctAnswer": "Reuse letters to print many pages", "explanation": "Movable type let printers arrange reusable letters to make many copies of pages more quickly." },
+        { "type": "true_false", "prompt": "Brunelleschi’s dome was built for Florence Cathedral.", "correctAnswer": "true", "explanation": "This is true. Brunelleschi designed the cathedral’s huge dome in Florence during the fifteenth century." },
+        { "type": "short_answer", "prompt": "What city is home to the cathedral with Brunelleschi’s famous dome?", "correctAnswer": "Florence", "keywords": ["Florence", "Florentine", "Firenze"], "explanation": "The cathedral is in Florence, Italy. Its dome became one of the city’s most recognizable landmarks." }
+      ]
+    },
+    {
+      "name": "Books and Shared Knowledge",
+      "learnMoreImages": [
+        { "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/Gutenberg.press.jpg", "caption": "A photograph of a reproduction of a Gutenberg-era printing press at Lyon’s Printing History Museum, photographed in 2004 by George H. Williams. Presses like this helped printers make books more quickly than copying each page by hand." }
+      ],
+      "questions": [
+        { "type": "multiple_choice", "prompt": "Who developed a famous movable-type printing press in Europe in the 1400s?", "choices": ["Johannes Gutenberg", "Michelangelo", "Raphael", "Filippo Brunelleschi"], "correctAnswer": "Johannes Gutenberg", "explanation": "Johannes Gutenberg developed a movable-type printing press in Europe in the mid-1400s." },
+        { "type": "multiple_choice", "prompt": "Why did printing help ideas spread?", "choices": ["Printers could make many copies of books", "Books became too heavy to carry", "People stopped learning to read", "Every book was painted by hand"], "correctAnswer": "Printers could make many copies of books", "explanation": "Printing made it faster to produce multiple copies, so ideas could reach more readers than hand-copying allowed." },
+        { "type": "multiple_choice", "prompt": "Before printing, how were many books copied?", "choices": ["By hand", "By camera", "By radio", "By typewriter"], "correctAnswer": "By hand", "explanation": "Before printing presses spread, people copied books by hand, which took a long time." },
+        { "type": "true_false", "prompt": "After printing spread, every person in Europe could immediately read and afford books.", "correctAnswer": "false", "explanation": "This is false. Printing made books easier to produce, but many people still could not read or afford them." },
+        { "type": "short_answer", "prompt": "What invention helped printers make many copies of books?", "correctAnswer": "Printing press", "keywords": ["printing", "press", "printing press"], "explanation": "The printing press helped printers make copies more quickly and share books with more readers." }
+      ]
+    },
+    {
+      "name": "Exploration and Change",
+      "learnMoreImages": [],
+      "questions": [
+        { "type": "multiple_choice", "prompt": "What happened as Renaissance ideas spread across Europe?", "choices": ["People in different places adapted new ideas", "Every country changed in the same year", "All books disappeared", "Travel across oceans ended"], "correctAnswer": "People in different places adapted new ideas", "explanation": "Renaissance ideas traveled and were adapted differently in different places over many generations." },
+        { "type": "multiple_choice", "prompt": "What did sailors and mapmakers gather during longer voyages?", "choices": ["Information about distant places", "New kinds of dinosaurs", "Messages from the Moon", "Maps of other planets"], "correctAnswer": "Information about distant places", "explanation": "Longer voyages gave European mapmakers new information about distant places, though their maps were still incomplete." },
+        { "type": "multiple_choice", "prompt": "Which is a careful way to describe the Renaissance?", "choices": ["A long period of changes that affected places differently", "One event that changed everyone overnight", "A time when nobody traveled", "A movement that happened only in one painting"], "correctAnswer": "A long period of changes that affected places differently", "explanation": "The Renaissance unfolded over centuries and did not affect every person or place in the same way." },
+        { "type": "true_false", "prompt": "European voyages and colonization harmed many Indigenous communities.", "correctAnswer": "true", "explanation": "This is true. Voyages connected distant regions, while conquest and colonization brought serious harm to Indigenous peoples." },
+        { "type": "short_answer", "prompt": "What is one tool that helped sailors and mapmakers describe places?", "correctAnswer": "A map", "keywords": ["map", "maps", "mapmaking", "mapmaker"], "explanation": "Maps helped sailors and mapmakers record and share information about places, though early maps could be incomplete." }
+      ]
+    }
+  ]
+}

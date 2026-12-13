@@ -102,6 +102,16 @@ const TOPIC_THEMES = {
       { dot: 'bg-rose-500',    cardBg: 'bg-rose-50',    border: 'border-rose-200 border-l-4 border-l-rose-500',       hover: 'hover:border-rose-300',    text: 'text-rose-700',    emoji: '🤖' },
     ],
   },
+  'the-renaissance': {
+    gradient: 'linear-gradient(to bottom, #b45309, #7c3aed, #0e7490, #d97706, #15803d)',
+    chapters: [
+      { dot: 'bg-amber-700',   cardBg: 'bg-amber-50',   border: 'border-amber-200 border-l-4 border-l-amber-700',   hover: 'hover:border-amber-300',   text: 'text-amber-800',   emoji: '📜' },
+      { dot: 'bg-rose-500',    cardBg: 'bg-rose-50',    border: 'border-rose-200 border-l-4 border-l-rose-500',     hover: 'hover:border-rose-300',    text: 'text-rose-700',    emoji: '🎨' },
+      { dot: 'bg-sky-600',     cardBg: 'bg-sky-50',     border: 'border-sky-200 border-l-4 border-l-sky-600',       hover: 'hover:border-sky-300',     text: 'text-sky-700',     emoji: '🏛️' },
+      { dot: 'bg-violet-600',  cardBg: 'bg-violet-50',  border: 'border-violet-200 border-l-4 border-l-violet-600', hover: 'hover:border-violet-300',  text: 'text-violet-700',  emoji: '📚' },
+      { dot: 'bg-emerald-600', cardBg: 'bg-emerald-50', border: 'border-emerald-200 border-l-4 border-l-emerald-600', hover: 'hover:border-emerald-300', text: 'text-emerald-700', emoji: '🧭' },
+    ],
+  },
 }
 
 const DEFAULT_THEMES = {
